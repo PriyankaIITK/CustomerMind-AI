@@ -1,0 +1,92 @@
+/* Improved assistant response layout */
+
+.message-bubble-wrapper.assistant {
+  width: 100%;
+  max-width: 1100px;
+}
+
+.message-bubble-wrapper.assistant .message-content-bubble {
+  flex: 1;
+  min-width: 0;
+  padding: 1.5rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+/* Markdown tables */
+
+.markdown-table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.25rem 0;
+  border: 1px solid #2b2b3d;
+  border-radius: 10px;
+}
+
+.markdown-table-container table {
+  width: 100%;
+  min-width: 550px;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.markdown-table-container th {
+  background: #1c2631;
+  color: #5eead4;
+  padding: 14px;
+  font-weight: 600;
+  border-bottom: 1px solid #374151;
+}
+
+.markdown-table-container td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #262636;
+  vertical-align: top;
+}
+
+.markdown-table-container tr:nth-child(even) {
+  background-color: #181822;
+}
+
+.markdown-table-container tr:last-child td {
+  border-bottom: none;
+}
+
+.markdown-table-container tbody tr:hover {
+  background-color: #20202c;
+}
+
+/* Report formatting */
+
+.message-markdown h1,
+.message-markdown h2,
+.message-markdown h3 {
+  color: #5eead4;
+  font-weight: 600;
+}
+
+.message-markdown strong {
+  color: #f1f5f9;
+}
+
+.message-markdown li {
+  margin-bottom: 0.5rem;
+}
+
+.message-markdown hr {
+  border: none;
+  border-top: 1px solid #303040;
+  margin: 1.5rem 0;
+}
+
+@media (max-width: 640px) {
+  .message-bubble-wrapper.assistant {
+    max-width: 100%;
+    gap: 0.5rem;
+  }
+
+  .message-bubble-wrapper.assistant .message-content-bubble {
+    padding: 0.9rem;
+  }
+}
