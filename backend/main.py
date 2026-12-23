@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+import os
 from contextlib import asynccontextmanager
 from logger import logging
 from backend.services.routes import chat_endpoint, data_endpoints
@@ -72,8 +73,13 @@ app = FastAPI(
 from fastapi.middleware.cors import CORSMiddleware
 
 origins = [
-    "http://localhost:5173",   # Vite
+    "http://localhost:5173",
 ]
+
+frontend_url = os.getenv("FRONTEND_URL")
+
+if frontend_url:
+    origins.append(frontend_url.rstrip("/"))
 
 app.add_middleware(
     CORSMiddleware,
