@@ -381,6 +381,14 @@ Followed by:
 ---
 
 ---
+## 🚀 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-CustomerMind%20AI-2DD4BF?style=for-the-badge)](YOUR_FRONTEND_URL)
+
+**Backend API:** [FastAPI Documentation](https://customermind-ai-1.onrender.com)
+
+> The application is hosted on Render's free tier. The initial request may take longer due to cold startup.
+
 
 ## License
 
